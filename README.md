@@ -10,6 +10,8 @@ cp .env.example .env
 npm run ios   # or: npm run android
 ```
 
+Prebuilt Android APK (`arm64-v8a`): [Download v1.0.0](https://github.com/himanshu8443/tripare-dog-breeds/releases/tag/v1.0.0)
+
 ## Architecture Overview
 
 `tripare-dog-breeds` is structured as an offline-first mobile client around the Dog API v2 (`https://dogapi.dog/api/v2`). On launch, the app immediately hydrates its normalized Zustand store (`breedsById`, `groupsById`) from a local `expo-sqlite` database (`tripare_dog_breeds.db` in WAL mode), allowing all 283 breeds to render without waiting for the network.
