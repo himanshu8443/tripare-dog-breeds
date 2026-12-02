@@ -1,0 +1,24 @@
+appId: com.anonymous.triparedogbreeds
+---
+- launchApp
+- extendedWaitUntil:
+    visible:
+      id: "search-input"
+    timeout: 15000
+- tapOn:
+    id: "search-input"
+- inputText: "Affen"
+- extendedWaitUntil:
+    visible:
+      id: "breed-row-Affenpinscher"
+    timeout: 10000
+- tapOn:
+    id: "breed-row-Affenpinscher"
+- assertVisible: "Description"
+- assertVisible: "Vital Stats"
+- tapOn:
+    id: "tab-traits"
+- assertVisible: "Breed Traits"
+- tapOn:
+    id: "tab-gallery"
+- assertVisible: "Gallery"
